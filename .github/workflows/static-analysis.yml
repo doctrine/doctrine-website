@@ -7,5 +7,5 @@ jobs:
     name: "Static Analysis"
     uses: "doctrine/.github/.github/workflows/phpstan.yml@16.2.0"
     with:
-      php-version: "8.5"
+      php-version: "8.6"
       composer-dependency-versions: "locked"
