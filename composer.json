@@ -11,7 +11,7 @@
         }
     ],
     "require": {
-        "php": "8.5.*",
+        "php": "8.6.*",
         "algolia/algoliasearch-client-php": "^4",
         "doctrine/collections": "^3",
         "doctrine/dbal": "^4.0",
@@ -64,7 +64,7 @@
             "php-http/discovery": true
         },
         "platform": {
-            "php": "8.5.0"
+            "php": "8.6.0"
         },
         "sort-packages": true
     },
